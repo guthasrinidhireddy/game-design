@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Tank Busters &mdash; Game Design Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════ NAVBAR ═══════════════════════ -->
+  <header class="navbar">
+    <a href="#hero" class="nav-brand">
+      <span>&#127918;</span> 3D Tank Busters
+    </a>
+    <nav class="nav-links">
+      <a href="#acknowledgement">Acknowledgement</a>
+      <a href="#course">Course</a>
+      <a href="#project">Project</a>
+      <a href="#gameplay">Gameplay</a>
+      <a href="#tech">Tech Stack</a>
+      <a href="#gallery">Screenshots</a>
+      <a href="#github">GitHub</a>
+      <a href="#team">Team</a>
+    </nav>
+    <a href="https://github.com/" target="_blank" rel="noopener" class="nav-gh">&#128187; GitHub</a>
+  </header>
+
+  <!-- ───── ACKNOWLEDGEMENT BANNER ───── -->
+  <section class="acknowledgement">
+    <div class="ack-inner">
+      <p class="ack-label">&#127775; Acknowledgement</p>
+      <p class="ack-text">
+        We express our sincere gratitude to
+        <strong>Dr. Vijay Chandra Jadala sir</strong>, Faculty In-charge,
+        for his invaluable guidance and mentorship throughout this project.
+        We also extend our heartfelt thanks to
+        <strong>Sujitha mam</strong>, Lab Faculty,
+        for her constant support and encouragement during the development process.
+        This project would not have been possible without their dedication and expertise.
+      </p>
+    </div>
+  </section>
+
+  <!-- ───── HERO ───── -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-tag">Game Design Project</p>
+      <h1 class="hero-title">3D Tank Busters</h1>
+      <p class="hero-subtitle">
+        A creative game design project crafted with passion, strategy, and innovation.
+      </p>
+      <a href="#game" class="btn-primary">Explore the Game</a>
+      <a href="#team" class="btn-secondary">Meet the Team</a>
+    </div>
+    <div class="hero-art">
+      <div class="controller-icon">&#127918;</div>
+    </div>
+  </section>
+
+  <!-- ───── ABOUT ───── -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About the Project</h2>
+      <div class="about-grid">
+        <div class="about-card">
+          <div class="card-icon">&#127919;</div>
+          <h3>Objective</h3>
+          <p>
+            To design and develop an engaging video game that demonstrates core principles
+            of game mechanics, level design, and user experience.
+          </p>
+        </div>
+        <div class="about-card">
+          <div class="card-icon">&#128736;</div>
+          <h3>Tools &amp; Tech</h3>
+          <p>
+            <!-- INSERT TOOLS / ENGINE / TECH STACK HERE -->
+            Game engine, design tools, and development frameworks used in the project.
+          </p>
+        </div>
+        <div class="about-card">
+          <div class="card-icon">&#129504;</div>
+          <h3>Genre</h3>
+          <p>
+            <!-- INSERT GAME GENRE HERE -->
+            Explore the unique genre and gameplay style that defines this project.
+          </p>
+        </div>
+        <div class="about-card">
+          <div class="card-icon">&#129504;</div>
+          <h3>Skills</h3>
+          <p>
+            <!-- INSERT GAME GENRE HERE -->
+            Explore the unique genre and gameplay style that defines this project.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── THE GAME ───── -->
+  <section id="game" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">The Game</h2>
+      <div class="game-showcase">
+        <div class="game-info">
+          <h3 class="game-name">3D Tank Busters</h3>
+          <p class="game-desc">
+            <!-- INSERT GAME DESCRIPTION HERE -->
+            
+          </p>
+          <ul class="game-features">
+            <li>&#10003; <!-- Feature 1 --></li>
+            <li>&#10003; <!-- Feature 2 --></li>
+            <li>&#10003; <!-- Feature 3 --></li>
+            <li>&#10003; <!-- Feature 4 --></li>
+          </ul>
+        </div>
+        <div class="game-screenshot">
+          <figure class="showcase-img-wrap">
+            <img src="images/ss1.jpg" alt="3D Tank Busters — Cover Art"
+                 onerror="this.closest('figure').classList.add('img-missing')" />
+            <figcaption>Game Screenshot</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── GALLERY ───── -->
+  <!-- Pure-CSS lightbox overlays -->
+  <div id="lb1" class="lightbox"><a href="#gallery" class="lb-close">&#10005;</a><img src="images/ss1.jpg" alt="Screenshot 1" /></div>
+  <div id="lb2" class="lightbox"><a href="#gallery" class="lb-close">&#10005;</a><img src="images/ss2.jpg" alt="Screenshot 2" /></div>
+  <div id="lb3" class="lightbox"><a href="#gallery" class="lb-close">&#10005;</a><img src="images/ss3.jpg" alt="Screenshot 3" /></div>
+  <div id="lb4" class="lightbox"><a href="#gallery" class="lb-close">&#10005;</a><img src="images/ss4.jpg" alt="Screenshot 4" /></div>
+  <div id="lb5" class="lightbox"><a href="#gallery" class="lb-close">&#10005;</a><img src="images/ss5.jpg" alt="Screenshot 5" /></div>
+
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="section-title">Screenshots</h2>
+      <p class="gallery-hint">
+        Click any screenshot to enlarge.
+      </p>
+      <div class="gallery-grid">
+
+        <figure class="gallery-item">
+          <a href="#lb1">
+            <img src="images/ss1.jpg" alt="3D Tank Busters — Screenshot 1" />
+            <div class="gallery-overlay"><span class="zoom-icon">&#128269;</span><p>Screenshot 1</p></div>
+          </a>
+          <figcaption>Screenshot 1</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <a href="#lb2">
+            <img src="images/ss2.jpg" alt="3D Tank Busters — Screenshot 2" />
+            <div class="gallery-overlay"><span class="zoom-icon">&#128269;</span><p>Screenshot 2</p></div>
+          </a>
+          <figcaption>Screenshot 2</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <a href="#lb3">
+            <img src="images/ss3.jpg" alt="3D Tank Busters — Screenshot 3" />
+            <div class="gallery-overlay"><span class="zoom-icon">&#128269;</span><p>Screenshot 3</p></div>
+          </a>
+          <figcaption>Screenshot 3</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <a href="#lb4">
+            <img src="images/ss4.jpg" alt="3D Tank Busters — Screenshot 4" />
+            <div class="gallery-overlay"><span class="zoom-icon">&#128269;</span><p>Screenshot 4</p></div>
+          </a>
+          <figcaption>Screenshot 4</figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <a href="#lb5">
+            <img src="images/ss5.jpg" alt="3D Tank Busters — Screenshot 5" />
+            <div class="gallery-overlay"><span class="zoom-icon">&#128269;</span><p>Screenshot 5</p></div>
+          </a>
+          <figcaption>Screenshot 5</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── TEAM ───── -->
+  <section id="team" class="section section-dark">
+    <div class="container">
+      <h2 class="section-title">Our Team</h2>
+
+      <!-- Faculty -->
+      <h3 class="sub-heading">Faculty Guidance</h3>
+      <div class="team-grid">
+        <div class="team-card faculty">
+          <div class="avatar">&#128104;&#8205;&#127979;</div>
+          <h4>Dr. Vijay Chandra Jadala</h4>
+          <p class="role">Faculty In-charge</p>
+          <p class="dept"><!-- INSERT DEPARTMENT / DESIGNATION --></p>
+        </div>
+        <div class="team-card faculty">
+          <div class="avatar">&#128105;&#8205;&#127979;</div>
+          <h4>Sujitha</h4>
+          <p class="role">Lab Faculty</p>
+          <p class="dept"><!-- INSERT DEPARTMENT / DESIGNATION --></p>
+        </div>
+      </div>
+
+      <!-- Students -->
+      <h3 class="sub-heading" style="margin-top:3rem;">Student Developers</h3>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="avatar">&#128100;</div>
+          <h4>Srinidhi Gutha</h4>
+          <p class="role"><!-- Role --></p>
+        </div>
+        <div class="team-card">
+          <div class="avatar">&#128100;</div>
+          <h4>Humera Mahveen</h4>
+          <p class="role"><!-- Role --></p>
+        </div>
+        <div class="team-card">
+          <div class="avatar">&#128100;</div>
+          <h4>Muztaba Ahmedh</h4>
+          <p class="role"><!-- Role --></p>
+        </div>
+        <div class="team-card">
+          <div class="avatar">&#128100;</div>
+          <h4>Md.Shahid</h4>
+          <p class="role"><!-- Role --></p>
+        </div>
+        <div class="team-card">
+          <div class="avatar">&#128100;</div>
+          <h4>Abhishek</h4>
+          <p class="role"><!-- Role --></p>
+        </div>
+        <div class="team-card">
+          <div class="avatar">&#128100;</div>
+          <h4>Shewbaz</h4>
+          <p class="role"><!-- Role --></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── CONTACT / LINKS ───── -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Project Links</h2>
+      <div class="links-row">
+        <a href="#" class="link-card">
+          <span>&#128196;</span>
+          <p>Documentation</p>
+        </a>
+        <a href="https://github.com/mdshahid77777/3D-TANK-BUSTER-GAME-UNITY" class="link-card">
+          <span>&#128187;</span>
+          <p>GitHub Repo</p>
+        </a>
+        <a href="#" class="link-card">
+          <span>&#9654;</span>
+          <p>Play Demo</p>
+        </a>
+        <a href="#" class="link-card">
+          <span>&#127916;</span>
+          <p>Trailer / Video</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── FOOTER ───── -->
+  <footer class="footer">
+    <p>
+      Guided by <strong>Dr. Vijay Chandra Jadala</strong> &amp;
+      <strong>Sujitha</strong> (Lab Faculty)
+    </p>
+    <p class="footer-sub">
+      <!-- INSERT COLLEGE / DEPARTMENT NAME -->
+      &copy; 2026 Game Design Project. All rights reserved.
+    </p>
+  </footer>
+
+</body>
+</html>
